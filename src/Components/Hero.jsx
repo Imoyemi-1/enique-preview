@@ -28,44 +28,46 @@ const Hero = () => {
     //           Get Perfect Styles, Every Time With Us.
     //         </p>
     //       </div>
-    //       <Button
-    //         variant='outline'
-    //         className='w-38.75 h-10 lg:h-11 lg:w-42 hover:text-white hover:bg-transparent rounded-4xl font-Instrument duration-300 ease-linear text-base bg-[#fdfafa]'
-    //       >
-    //         Book Now
-    //       </Button>
+    //
     //     </div>
     //   </div>
-    //   <div className='h-20 text-lg font-bold flex items-center bg-[#F0E3FB] rounded-b-xl'>
-    //     <Slider />
-    //   </div>
+    //
     // </section>
-    <section className='relative h-screen w-full overflow-hidden bg-black'>
-      {/* Video Background */}
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
-        className='absolute inset-0 w-full h-full object-cover object-[80% 80%]  opacity-90'
-      >
-        <source src='/euniquehero.mp4' type='video/mp4' />
-      </video>
+    <section>
+      <div className='relative h-screen w-full overflow-hidden bg-black'>
+        {/* Video Background */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className='absolute inset-0 w-full h-full object-cover object-[80% 80%]  opacity-90'
+        >
+          <source src='/euniquehero.mp4' type='video/mp4' />
+        </video>
 
-      {/* Overlay */}
-      <div className='absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/60' />
+        {/* Overlay */}
+        <div className='absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/60' />
 
-      {/* Content */}
-      <div className='relative z-10 flex flex-col items-center justify-center h-full text-center px-6'>
-        <h1 className='text-5xl md:text-7xl font-bold text-white mb-6'>
-          Eunique Hair Studio
-        </h1>
-        <p className='text-xl md:text-2xl text-white/90 mb-10 max-w-2xl'>
-          Luxury Installs & Custom Color
-        </p>
-        <button className='bg-white text-black px-10 py-4 rounded-full text-lg font-semibold hover:scale-105 transition shadow-2xl'>
-          Book Your Transformation
-        </button>
+        {/* Content */}
+        <div className='relative z-10 flex flex-col items-center justify-center h-full text-center px-6'>
+          <h1 className='text-5xl md:text-7xl font-bold text-white mb-6'>
+            YOUR HAIR. <br /> OUR PASSION
+          </h1>
+          <p className='text-xl md:text-2xl text-white/90 mb-10 max-w-2xl'>
+            Get premium installs that look natural and last,Every Time With Us.
+          </p>
+
+          <Button
+            variant='outline'
+            className=' text-black px-10 py-6 rounded-full text-lg hover:text-white hover:bg-transparent font-Instrument shadow-2xl duration-300 ease-linear  bg-[#fdfafa]'
+          >
+            Book Your Transformation
+          </Button>
+        </div>
+      </div>
+      <div className='h-20 text-lg font-bold flex items-center bg-[#F0E3FB] rounded-b-xl'>
+        <Slider />
       </div>
     </section>
   );
